@@ -17,8 +17,8 @@ on:
 env:
   AWS_ROLE_ARN: arn:aws:iam::442879246345:role/lea-review-bedrock
   AWS_REGION: us-east-1
-  REVIEW_MODEL: us.anthropic.claude-opus-4-6-v1
-  SMALL_FAST_MODEL: us.anthropic.claude-sonnet-4-6
+  REVIEW_MODEL: us.anthropic.claude-opus-5-5
+  SMALL_FAST_MODEL: us.anthropic.claude-sonnet-5-5
 
 jobs:
   claude:
